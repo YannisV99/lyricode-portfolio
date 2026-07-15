@@ -7,4 +7,10 @@ import { RouterView } from 'vue-router';
   <RouterView />
 </template>
 
-<style scoped></style>
+<style lang="scss">
+body {
+  margin: 0;
+  font-family: $font-family;
+  user-select: none;
+}
+</style>
