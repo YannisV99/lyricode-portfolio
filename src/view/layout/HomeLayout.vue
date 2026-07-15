@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { NavBar } from "@/component/Bars";
+import { NavBar } from '@/component/bars'
 </script>
 
 <template>
-    <NavBar />
+  <NavBar />
   <RouterView />
 </template>
 
