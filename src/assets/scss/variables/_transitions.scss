@@ -1,1 +1,5 @@
-$transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+$transition:
+  background 180ms ease,
+  color 180ms ease,
+  transform 180ms ease;
+$transition-ease: transform 0.2s ease;
