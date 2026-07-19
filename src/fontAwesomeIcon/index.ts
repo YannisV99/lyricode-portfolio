@@ -1,5 +1,5 @@
 import { library } from '@fortawesome/fontawesome-svg-core'
 
-import { faBars, faXmark } from '@fortawesome/free-solid-svg-icons'
+import { faBars, faXmark, faStar, faAngleRight } from '@fortawesome/free-solid-svg-icons'
 
-library.add(faBars, faXmark)
+library.add(faBars, faXmark, faStar, faAngleRight)
