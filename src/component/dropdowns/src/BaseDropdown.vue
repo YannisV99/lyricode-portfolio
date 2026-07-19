@@ -34,7 +34,7 @@ const close = () => {
     cursor: pointer;
     color: $links-color;
     border-radius: $border-radius;
-    border: 1px solid $toggle-border-color;
+    border: 1px solid $border-color;
     min-width: 40px;
     min-height: 40px;
     display: flex;
@@ -57,7 +57,7 @@ const close = () => {
     padding: 10px;
     width: calc(100% - 30px);
     background: rgba($nav-color, 0.95);
-    border: 1px solid $toggle-border-color;
+    border: 1px solid $border-color;
     border-radius: $border-radius;
     display: flex;
     flex-direction: column;

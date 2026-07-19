@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Avatar from '@/assets/images/avatar.png'
-import { CardButton } from '@/component/buttons'
+import { BaseButton } from '@/component/buttons'
 </script>
 
 <template>
@@ -8,7 +8,7 @@ import { CardButton } from '@/component/buttons'
     <div class="avatar-container">
       <img :src="Avatar" alt="Yannis 3D Avatar" class="image" />
     </div>
-    <CardButton
+    <BaseButton
       class="small-card"
       color="primary"
       :icon="false"

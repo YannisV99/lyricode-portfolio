@@ -59,7 +59,7 @@ const handleNav = (value: string) => {
   z-index: 20;
 
   .nav-container {
-    width: min($max-width, calc(100vw - 30px));
+    width: min($max-width, calc(100% - 30px));
     height: $nav-height;
     margin: 0 auto;
     display: flex;

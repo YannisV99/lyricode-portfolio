@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { RouterView } from 'vue-router';
-
+import { RouterView } from 'vue-router'
 </script>
 
 <template>
@@ -8,9 +7,15 @@ import { RouterView } from 'vue-router';
 </template>
 
 <style lang="scss">
-body {
-  margin: 0;
-  font-family: $font-family;
-  user-select: none;
+html {
+  -webkit-tap-highlight-color: transparent;
+
+  body {
+    margin: 0;
+    font-family: $font-family;
+    color: $white;
+    background-color: $bg-color;
+    user-select: none;
+  }
 }
 </style>
