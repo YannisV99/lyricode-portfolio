@@ -14,11 +14,15 @@ defineProps({
     type: String,
     default: '',
   },
+  isDark: {
+    type: Boolean,
+    default: true,
+  },
 })
 </script>
 
 <template>
-  <div class="base-tag">
+  <div class="base-tag" :class="{ dark: isDark }">
     <FontAwesomeIcon v-if="icon" :icon="icon" class="icon" :class="color" />
     <span v-if="text" class="text">{{ text }}</span>
   </div>
@@ -30,15 +34,20 @@ defineProps({
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 0 0 20px;
   padding: 8px 16px;
   border: 1px solid $border-color;
   border-radius: $border-radius-rounded;
   background: $button-bg-color;
 
+  &.dark {
+    background: $bg-color;
+  }
+
   .icon {
-    &.yellow {
-      color: $yellow;
+    @each $name, $color in $theme-colors {
+      &.#{$name} {
+        color: $color;
+      }
     }
   }
 
