@@ -10,6 +10,10 @@ defineProps({
     type: Boolean,
     default: true,
   },
+  frontIcon: {
+    type: String,
+    default: '',
+  },
   title: {
     type: String,
     default: '',
@@ -30,14 +34,26 @@ defineProps({
     type: Boolean,
     default: false,
   },
+  isTransform: {
+    type: Boolean,
+    default: true,
+  },
 })
 </script>
 
 <template>
   <div class="base-button" :class="[shadowColor, { hover: isHover, 'dark-bg': isDarkBg }]">
-    <FontAwesomeIcon v-if="isFrontIcon" icon="fa-solid fa-angle-right" class="icon" />
+    <FontAwesomeIcon
+      v-if="isFrontIcon"
+      :icon="frontIcon"
+      :class="[{ icon: shadowColor && isTransform }]"
+    />
     <span v-if="title">{{ title }}</span>
-    <FontAwesomeIcon v-if="isBackIcon" :icon="backIcon" class="icon" />
+    <FontAwesomeIcon
+      v-if="isBackIcon"
+      :icon="backIcon"
+      :class="[{ icon: shadowColor && isTransform }]"
+    />
   </div>
 </template>
 
@@ -71,8 +87,13 @@ defineProps({
   }
 
   .icon {
-    color: $blue;
     transition: $transition-ease;
+
+    @each $name, $shadowColor in $theme-colors {
+      &.#{$name} {
+        color: $shadowColor;
+      }
+    }
   }
 
   @each $name, $color in $theme-colors {

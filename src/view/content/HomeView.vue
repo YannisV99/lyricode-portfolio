@@ -52,7 +52,11 @@ const projectList: ProjectInterface[] = [
             housing.</span
           >
         </div>
-        <BaseButton shadow-color="blue" title="View Projects" />
+        <BaseButton
+          shadow-color="blue"
+          title="View Projects"
+          front-icon="fa-solid fa-angle-right"
+        />
       </template>
       <template #right>
         <AvatarCard color="primary" :icon="false" />
@@ -82,6 +86,33 @@ const projectList: ProjectInterface[] = [
         />
       </BaseGrid>
     </div>
+
+    <div class="section">
+      <PageTitle title="Contact Me" />
+      <div class="tags">
+        <BaseButton
+          :is-front-icon="true"
+          front-icon="fa-brands fa-instagram"
+          :is-dark-bg="true"
+          shadow-color="purple"
+          :is-transform="false"
+        />
+        <BaseButton
+          :is-front-icon="true"
+          front-icon="fa-brands fa-github"
+          :is-dark-bg="true"
+          shadow-color="purple"
+          :is-transform="false"
+        />
+        <BaseButton
+          :is-front-icon="true"
+          front-icon="fa-brands fa-whatsapp"
+          :is-dark-bg="true"
+          shadow-color="green"
+          :is-transform="false"
+        />
+      </div>
+    </div>
   </div>
 </template>
 
@@ -92,6 +123,7 @@ const projectList: ProjectInterface[] = [
   justify-content: center;
   width: min($max-width, calc(100% - 30px));
   margin: 0 auto;
+  margin-bottom: 40px;
   gap: 40px;
 
   .hero-text {
@@ -120,5 +152,9 @@ const projectList: ProjectInterface[] = [
   display: flex;
   flex-direction: column;
   gap: 20px;
+
+  .tags {
+    @include tags-wrapper;
+  }
 }
 </style>

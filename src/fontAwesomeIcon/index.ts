@@ -22,6 +22,8 @@ import {
   faPostgresql,
   faGithub,
   faFigma,
+  faInstagram,
+  faWhatsapp,
 } from '@fortawesome/free-brands-svg-icons'
 
 library.add(
@@ -45,5 +47,7 @@ library.add(
     faPostgresql,
     faGithub,
     faFigma,
+    faInstagram,
+    faWhatsapp,
   ] as unknown as IconDefinition[]),
 )
