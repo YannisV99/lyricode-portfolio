@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import LogoImage from '@/assets/images/logo-text-only.png'
+import { useRouter } from 'vue-router'
 
 import { useDevice } from '@/services/viewService'
 
 import { BaseDropdown, BaseDropdownItem } from '@/component/dropdowns'
 
 const { isDesktop } = useDevice()
+const router = useRouter()
 
 const navLinks = [
   { value: 'about', label: 'About' },
@@ -15,7 +17,7 @@ const navLinks = [
 ]
 
 const handleNav = (value: string) => {
-  console.log(`Navigating to ${value}`)
+  router.push({ hash: `#${value}` })
 }
 </script>
 

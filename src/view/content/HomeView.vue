@@ -66,12 +66,12 @@ const projectList: ProjectInterface[] = [
     <div class="section">
       <PageTitle title="About Me" />
       <BaseGrid>
-        <AboutCard />
-        <SkillCard color="purple" title="Skills" sec-title="Tools" />
+        <AboutCard id="about" />
+        <SkillCard id="skills" color="purple" title="Skills" sec-title="Tools" />
       </BaseGrid>
     </div>
 
-    <div class="section">
+    <div class="section" id="projects">
       <PageTitle title="Projects" />
       <BaseGrid>
         <ProjectCard
@@ -87,7 +87,7 @@ const projectList: ProjectInterface[] = [
       </BaseGrid>
     </div>
 
-    <div class="section">
+    <div class="section" id="contact">
       <PageTitle title="Contact Me" />
       <div class="tags">
         <BaseButton
