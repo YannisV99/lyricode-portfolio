@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import LogoImage from '@/assets/images/logo-text-only.png'
+import LogoImage from '@/assets/images/logo_text_only.png'
 import { useRouter } from 'vue-router'
 
 import { useDevice } from '@/services/viewService'
