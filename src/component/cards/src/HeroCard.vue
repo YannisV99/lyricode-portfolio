@@ -26,9 +26,6 @@ defineProps({
 
 <style scoped lang="scss">
 .hero-card {
-  width: min($max-width, calc(100% - 30px));
-  margin: 0 auto;
-
   .hero-content {
     min-height: calc(100% - 70px);
     position: relative;
