@@ -2,6 +2,7 @@
 import LogoImage from '@/assets/images/logo-text-only.png'
 
 import { useDevice } from '@/services/viewService'
+
 import { BaseDropdown, BaseDropdownItem } from '@/component/dropdowns'
 
 const { isDesktop } = useDevice()
