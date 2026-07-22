@@ -5,8 +5,12 @@ import {
   faXmark,
   faStar,
   faAngleRight,
-  faPhone,
-  faBug,
+  faCode,
+  faWandMagicSparkles,
+  faMobile,
+  faPuzzlePiece,
+  faTriangleExclamation,
+  faArrowRight,
 } from '@fortawesome/free-solid-svg-icons'
 
 import {
@@ -16,6 +20,8 @@ import {
   faSass,
   faVuejs,
   faPostgresql,
+  faGithub,
+  faFigma,
 } from '@fortawesome/free-brands-svg-icons'
 
 library.add(
@@ -24,13 +30,20 @@ library.add(
     faXmark,
     faStar,
     faAngleRight,
-    faPhone,
-    faBug,
+    faCode,
+    faWandMagicSparkles,
+    faMobile,
+    faPuzzlePiece,
+    faTriangleExclamation,
+    faArrowRight,
+
     faHtml5,
     faCss3,
     faTypescript,
     faSass,
     faVuejs,
     faPostgresql,
+    faGithub,
+    faFigma,
   ] as unknown as IconDefinition[]),
 )
