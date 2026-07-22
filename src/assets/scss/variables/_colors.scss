@@ -9,6 +9,16 @@ $blue: #a0c4e2;
 $purple: #d8b4e2;
 $orange: #ffb876;
 
+$theme-colors: (
+  'white': $white,
+  'yellow': $yellow,
+  'red': $red,
+  'green': $green,
+  'blue': $blue,
+  'purple': $purple,
+  'orange': $orange,
+);
+
 $hero-card-bg-color: #111111;
 $hero-card-red-color: #f9731626;
 $hero-card-green-color: #84cc1626;
@@ -33,3 +43,12 @@ $gray-300: #e3e3e3;
 $gray-500: #adb5bd;
 $gray-700: #525f7f;
 $gray-800: #32325d;
+
+// Brand Name
+$lock-n-roll: #303188;
+$splinergy: #f97316;
+
+$brand-colors: (
+  'l-n-r': $lock-n-roll,
+  'splinergy': $splinergy,
+);
