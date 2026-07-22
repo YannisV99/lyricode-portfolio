@@ -2,11 +2,11 @@
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
 defineProps({
-  color: {
+  shadowColor: {
     type: String,
-    default: 'primary',
+    default: '',
   },
-  icon: {
+  isFrontIcon: {
     type: Boolean,
     default: true,
   },
@@ -14,13 +14,30 @@ defineProps({
     type: String,
     default: '',
   },
+  isHover: {
+    type: Boolean,
+    default: true,
+  },
+  isBackIcon: {
+    type: Boolean,
+    default: false,
+  },
+  backIcon: {
+    type: String,
+    default: '',
+  },
+  isDarkBg: {
+    type: Boolean,
+    default: false,
+  },
 })
 </script>
 
 <template>
-  <div class="base-button" :class="color">
-    <FontAwesomeIcon v-if="icon" icon="fa-solid fa-angle-right" class="icon" />
+  <div class="base-button" :class="[shadowColor, { hover: isHover, 'dark-bg': isDarkBg }]">
+    <FontAwesomeIcon v-if="isFrontIcon" icon="fa-solid fa-angle-right" class="icon" />
     <span v-if="title">{{ title }}</span>
+    <FontAwesomeIcon v-if="isBackIcon" :icon="backIcon" class="icon" />
   </div>
 </template>
 
@@ -36,9 +53,12 @@ defineProps({
   border: 1px solid $border-color;
   border-radius: $border-radius;
   font-weight: $font-weight;
-  cursor: pointer;
   transition: $transition;
   text-decoration: none;
+
+  &.hover {
+    cursor: pointer;
+  }
 
   &:hover {
     .icon {
@@ -46,29 +66,20 @@ defineProps({
     }
   }
 
+  &.dark-bg {
+    background: $hero-card-bg-color;
+  }
+
   .icon {
     color: $blue;
     transition: $transition-ease;
   }
 
-  &.primary {
-    color: $white;
-    box-shadow: 5px 5px 0 $blue;
-  }
-
-  &.red {
-    color: $white;
-    box-shadow: 5px 5px 0 $red;
-  }
-
-  &.yellow {
-    color: $white;
-    box-shadow: 5px 5px 0 $yellow;
-  }
-
-  &.green {
-    color: $white;
-    box-shadow: 5px 5px 0 $green;
+  @each $name, $color in $theme-colors {
+    &.#{$name} {
+      color: $white;
+      box-shadow: 5px 5px 0 $color;
+    }
   }
 }
 </style>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Avatar from '@/assets/images/avatar.png'
+
 import { BaseButton } from '@/component/buttons'
 </script>
 
@@ -10,9 +11,11 @@ import { BaseButton } from '@/component/buttons'
     </div>
     <BaseButton
       class="small-card"
-      color="primary"
-      :icon="false"
+      shadow-color="blue"
+      :is-front-icon="false"
       title="Ambition. Practice. Value."
+      :is-hover="false"
+      :is-dark-bg="true"
     />
   </div>
 </template>
@@ -59,11 +62,6 @@ import { BaseButton } from '@/component/buttons'
     right: 30px;
     bottom: 70px;
     z-index: 3;
-    width: fit-content;
-    padding: 0 10px;
-    border: 1px solid $border-color;
-    border-radius: $border-radius;
-    background: $hero-card-bg-color;
     animation: floaty 4.8s ease-in-out infinite reverse;
   }
 }
