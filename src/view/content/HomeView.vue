@@ -1,8 +1,38 @@
 <script setup lang="ts">
-import { AvatarCard, HeroCard } from '@/component/cards'
-import { BaseTag } from '@/component/tags'
+import type { ProjectInterface } from '@/interfaces'
 
+import { AboutCard, AvatarCard, HeroCard, ProjectCard, SkillCard } from '@/component/cards'
+import { BaseTag } from '@/component/tags'
 import { BaseButton } from '@/component/buttons'
+import { PageTitle } from '@/component/labels'
+import { BaseGrid } from '@/component/grids'
+
+const projectList: ProjectInterface[] = [
+  {
+    title: 'Smart Locker System',
+    color: 'blue',
+    brandColor: 'l-n-r',
+    brandName: 'LOCK & ROLL',
+    description:
+      'Successfully developed and deployed the entire front-end ecosystem for a smart locker system, including a Kiosk Web interface optimized for touch interaction, a real-time User Web app for billing status, and a comprehensive Admin Dashboard for operational monitoring. Focused on component reusability and bulletproof error handling.',
+    tagList: [
+      'VUE3',
+      'TypeScript',
+      'Multi-Platform UI',
+      'Component Architecture',
+      'Error Handling',
+    ],
+  },
+  {
+    title: 'Smart Energy Meter System',
+    color: 'orange',
+    brandColor: 'splinergy',
+    brandName: 'SPLINERGY',
+    description:
+      'Responsible for the interface design and function development of Smart Energy Meter for rental housing...',
+    tagList: ['Vue3', 'TypeScript', 'Energy Monitoring', 'Dashboard'],
+  },
+]
 </script>
 
 <template>
@@ -22,18 +52,50 @@ import { BaseButton } from '@/component/buttons'
             housing.</span
           >
         </div>
-        <BaseButton color="primary" title="View Projects" />
+        <BaseButton shadow-color="blue" title="View Projects" />
       </template>
       <template #right>
         <AvatarCard color="primary" :icon="false" />
       </template>
     </HeroCard>
+
+    <div class="section">
+      <PageTitle title="About Me" />
+      <BaseGrid>
+        <AboutCard />
+        <SkillCard color="purple" title="Skills" sec-title="Tools" />
+      </BaseGrid>
+    </div>
+
+    <div class="section">
+      <PageTitle title="Projects" />
+      <BaseGrid>
+        <ProjectCard
+          v-for="project in projectList"
+          :key="project.brandName"
+          :title="project.title"
+          :color="project.color"
+          :brand-color="project.brandColor"
+          :brand-name="project.brandName"
+          :description="project.description"
+          :tag-list="project.tagList"
+        />
+      </BaseGrid>
+    </div>
   </div>
 </template>
 
 <style scoped lang="scss">
 .home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: min($max-width, calc(100% - 30px));
+  margin: 0 auto;
+  gap: 40px;
+
   .hero-text {
+    margin-top: 20px;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -52,5 +114,11 @@ import { BaseButton } from '@/component/buttons'
       line-height: 1.5;
     }
   }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 </style>
