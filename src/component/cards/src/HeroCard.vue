@@ -13,13 +13,16 @@ defineProps({
 
 <template>
   <div class="hero-card">
-    <div class="hero-content grid">
+    <div v-if="left && right" class="hero-content grid">
       <div v-if="left" class="left">
         <slot name="left"></slot>
       </div>
       <div v-if="right" class="right">
         <slot name="right"></slot>
       </div>
+    </div>
+    <div v-else class="hero-content">
+      <slot name="content"></slot>
     </div>
   </div>
 </template>
