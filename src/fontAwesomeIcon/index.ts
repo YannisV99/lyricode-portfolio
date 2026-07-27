@@ -11,6 +11,8 @@ import {
   faPuzzlePiece,
   faTriangleExclamation,
   faArrowRight,
+  faFilm,
+  faArrowLeft,
 } from '@fortawesome/free-solid-svg-icons'
 
 import {
@@ -38,6 +40,8 @@ library.add(
     faPuzzlePiece,
     faTriangleExclamation,
     faArrowRight,
+    faFilm,
+    faArrowLeft,
 
     faHtml5,
     faCss3,
