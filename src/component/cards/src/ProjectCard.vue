@@ -1,11 +1,16 @@
 <script setup lang="ts">
 import type { PropType } from 'vue'
+import { useRouter } from 'vue-router'
 
 import { BaseCard } from '@/component/cards'
 import { BaseTag } from '@/component/tags'
 import { BaseButton } from '@/component/buttons'
 
-defineProps({
+const props = defineProps({
+  id: {
+    type: String,
+    required: true,
+  },
   title: {
     type: String,
     default: '',
@@ -31,6 +36,15 @@ defineProps({
     default: () => [],
   },
 })
+
+const router = useRouter()
+
+const handleNavDetail = () => {
+  router.push({
+    name: 'ProjectDetail',
+    params: { id: props.id },
+  })
+}
 </script>
 
 <template>
@@ -52,6 +66,7 @@ defineProps({
           :is-dark-bg="true"
           :is-back-icon="true"
           back-icon="fa-solid fa-arrow-right"
+          @click="handleNavDetail"
         />
       </div>
     </div>
