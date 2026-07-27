@@ -9,6 +9,7 @@ import { BaseGrid } from '@/component/grids'
 
 const projectList: ProjectInterface[] = [
   {
+    id: 'lock-n-roll',
     title: 'Smart Locker System',
     color: 'blue',
     brandColor: 'l-n-r',
@@ -24,6 +25,7 @@ const projectList: ProjectInterface[] = [
     ],
   },
   {
+    id: 'splinergy',
     title: 'Smart Energy Meter System',
     color: 'orange',
     brandColor: 'splinergy',
@@ -52,11 +54,6 @@ const projectList: ProjectInterface[] = [
             housing.</span
           >
         </div>
-        <BaseButton
-          shadow-color="blue"
-          title="View Projects"
-          front-icon="fa-solid fa-angle-right"
-        />
       </template>
       <template #right>
         <AvatarCard color="primary" :icon="false" />
@@ -77,6 +74,7 @@ const projectList: ProjectInterface[] = [
         <ProjectCard
           v-for="project in projectList"
           :key="project.brandName"
+          :id="project.id"
           :title="project.title"
           :color="project.color"
           :brand-color="project.brandColor"
@@ -120,10 +118,6 @@ const projectList: ProjectInterface[] = [
 .home {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  width: min($max-width, calc(100% - 30px));
-  margin: 0 auto;
-  margin-bottom: 40px;
   gap: 40px;
 
   .hero-text {
