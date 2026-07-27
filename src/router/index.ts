@@ -11,8 +11,13 @@ const router = createRouter({
       children: [
         {
           path: '/',
-          name: 'home',
+          name: 'Home',
           component: () => import('@/view/content/HomeView.vue'),
+        },
+        {
+          path: '/project-detail/:id',
+          name: 'ProjectDetail',
+          component: () => import('@/view/content/ProjectDetail.vue'),
         },
       ],
     },
