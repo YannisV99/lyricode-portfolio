@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "career": {
+    "fe": "Frontend Engineer"
+  },
+  "hero": {
+    "title": "Every little step makes the big stage. Working hard for that 1% value. I am the creator.",
+    "description": "Hi, I'm Yannis Voo. I am a Frontend Engineer. I have experience written 'Smart Locker' for Residence, Exhibition Halls, and Bus Terminals, and I have also been responsible for the interface design and function development of 'Smart Energy Meter' for rental housing."
+  },
+  "avatar": {
+    "title": "Ambition. Practice. Value."
+  },
+  "pageTitle": {
+    "about": {
+      "aboutMe": "About Me",
+      "aboutText1": "I'm a Frontend Engineer who don't suggest writing hardcoded code. My goal is simple: write clean component structures that make future maintenance easy, and build web experiences that actually feel smooth.",
+      "aboutText2": "Living in KL. In a busy world, I choose to stop and think first. I believe we must know our true goal before we act, so that what we build today will stay strong tomorrow.",
+      "skills": "Skills",
+      "tools": "Tools"
+    },
+    "projects": "Projects",
+    "contact": "Contact Me"
+  },
+  "projectList": {
+    "lNR": {
+      "title": "Smart Locker System",
+      "brandName": "LOCK & ROLL",
+      "description": "Successfully developed and deployed the entire front-end ecosystem for a smart locker system, including a Kiosk Web interface optimized for touch interaction, a real-time User Web app for billing status, and a comprehensive Admin Dashboard for operational monitoring. Focused on component reusability and bulletproof error handling."
+    },
+    "splinergy": {
+      "title": "Smart Energy Meter System",
+      "brandName": "SPLINERGY",
+      "description": "Responsible for the interface design and function development of Smart Energy Meter for rental housing..."
+    }
+  },
+  "tagList": {
+    "vue": "VUE 3",
+    "css": "CSS3",
+    "sass": "SCSS",
+    "typeScript": "TypeScript",
+    "html": "HTML5",
+    "postgres": "PostgreSQL",
+    "githubDesktop": "Github Desktop",
+    "trae": "Trae IDE",
+    "vsc": "Visual Studio Code",
+    "canva": "Canva",
+    "figma": "Figma",
+    "json": "JSON",
+    "responsiveDesign": "Responsive Web Design (RWD)",
+    "pinia": "Pinia",
+    "restfulApi": "RESTful API",
+    "errorHandling": "Error Handling",
+    "i18n": "Internationalization (i18n)",
+    "postman": "Postman",
+    "jwt": "JWT Authentication",
+    "dataAnalytics": "Data Analytics",
+    "superAdmin": "Super Admin",
+    "admin": "Admin",
+    "clientUser": "Client View",
+    "authSession": "Session & Token Management",
+    "userManagement": "User & Role Management"
+  }
+}
