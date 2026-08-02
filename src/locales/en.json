@@ -204,7 +204,7 @@
   },
   "segment": {
     "statusBilling": "Status & Billing Web",
-    "kisok": "Kiosk Web",
+    "kiosk": "Kiosk Web",
     "admin": "Admin Web",
     "superAdmin": "Super Admin Web",
     "client": "Client Web"
