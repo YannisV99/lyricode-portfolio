@@ -1,5 +1,3 @@
-import NavBar from "./src/NavBar.vue";
+import NavBar from './src/NavBar.vue'
 
-export {
-    NavBar
-}
+export { NavBar }
