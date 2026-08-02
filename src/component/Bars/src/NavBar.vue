@@ -3,6 +3,8 @@ import LogoImage from '@/assets/images/logo_text_only.png'
 import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
+import { computed } from 'vue'
+import { useStorage } from '@vueuse/core'
 
 import { useDevice } from '@/services/viewService'
 
@@ -12,12 +14,15 @@ const { isDesktop } = useDevice()
 const router = useRouter()
 const { t, locale } = useI18n()
 
-const navLinks = [
+const storageLang = useStorage('lyricode.portfolio.lang', locale.value || 'en')
+locale.value = storageLang.value
+
+const navLinks = computed(() => [
   { value: 'about', label: t('nav.about') },
   { value: 'projects', label: t('nav.projects') },
   { value: 'skills', label: t('nav.skills') },
   { value: 'contact', label: t('nav.contact') },
-]
+])
 
 const languages = [
   { code: 'en', label: 'English', flag: 'https://flagcdn.com/w80/us.png' },
@@ -31,6 +36,7 @@ const handleNav = (value: string) => {
 
 const handleLang = (code: string) => {
   locale.value = code
+  storageLang.value = code
 }
 </script>
 
