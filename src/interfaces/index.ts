@@ -6,6 +6,7 @@ import type {
   SubSegmentInterface,
 } from './src/project'
 import type { SegmentInterface } from './src/segment'
+import type { TagInterface } from './src/tag'
 
 export type {
   ProjectInterface,
@@ -14,4 +15,5 @@ export type {
   HighlightInterface,
   ShowcaseInterface,
   SubSegmentInterface,
+  TagInterface,
 }
