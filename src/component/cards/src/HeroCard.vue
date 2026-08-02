@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { useDevice } from '@/services/viewService'
+
 defineProps({
   left: {
     type: Boolean,
@@ -9,11 +11,13 @@ defineProps({
     default: false,
   },
 })
+
+const { isDesktop } = useDevice()
 </script>
 
 <template>
   <div class="hero-card">
-    <div v-if="left && right" class="hero-content grid">
+    <div v-if="left && right" class="hero-content grid" :class="{ 'mobile-view': !isDesktop }">
       <div v-if="left" class="left">
         <slot name="left"></slot>
       </div>
@@ -21,7 +25,7 @@ defineProps({
         <slot name="right"></slot>
       </div>
     </div>
-    <div v-else class="hero-content">
+    <div v-else class="hero-content" :class="{ 'mobile-view': !isDesktop }">
       <slot name="content"></slot>
     </div>
   </div>
@@ -68,6 +72,13 @@ defineProps({
       grid-template-columns: minmax(0, 1fr) minmax(320px, 0.95fr);
       align-items: center;
       gap: 50px;
+    }
+
+    &.mobile-view {
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      margin: 20px 0;
     }
   }
 }

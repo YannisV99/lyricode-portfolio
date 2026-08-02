@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import LogoImage from '@/assets/images/logo_text_only.png'
 import { useRouter } from 'vue-router'
+import { useI18n } from 'vue-i18n'
 
 import { useDevice } from '@/services/viewService'
 
@@ -8,12 +9,13 @@ import { BaseDropdown, BaseDropdownItem } from '@/component/dropdowns'
 
 const { isDesktop } = useDevice()
 const router = useRouter()
+const { t } = useI18n()
 
 const navLinks = [
-  { value: 'about', label: 'About' },
-  { value: 'projects', label: 'Projects' },
-  { value: 'skills', label: 'Skills' },
-  { value: 'contact', label: 'Contact' },
+  { value: 'about', label: t('nav.about') },
+  { value: 'projects', label: t('nav.projects') },
+  { value: 'skills', label: t('nav.skills') },
+  { value: 'contact', label: t('nav.contact') },
 ]
 
 const handleNav = (value: string) => {
@@ -23,7 +25,7 @@ const handleNav = (value: string) => {
 
 <template>
   <div class="nav-bar">
-    <div class="nav-container">
+    <div class="nav-container" :class="{ 'mobile-view': !isDesktop }">
       <div class="brand-container">
         <img :src="LogoImage" alt="LyriCode Logo" class="brand-image" />
       </div>
@@ -40,10 +42,7 @@ const handleNav = (value: string) => {
         <BaseDropdownItem
           v-for="item in navLinks"
           :key="item.value"
-          @click="
-            handleNav(item.value);
-            close();
-          "
+          @click="(handleNav(item.value), close())"
           >{{ item.label }}</BaseDropdownItem
         >
       </BaseDropdown>
@@ -83,6 +82,14 @@ const handleNav = (value: string) => {
         font-size: $font-size;
         font-weight: $font-weight;
         color: $white;
+      }
+    }
+
+    &.mobile-view {
+      height: $nav-mobile-height;
+
+      .brand-image {
+        height: $nav-mobile-height;
       }
     }
 

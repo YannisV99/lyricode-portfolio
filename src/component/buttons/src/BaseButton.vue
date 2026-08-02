@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
+import { useDevice } from '@/services/viewService'
+
 defineProps({
   shadowColor: {
     type: String,
@@ -39,10 +41,15 @@ defineProps({
     default: true,
   },
 })
+
+const { isDesktop } = useDevice()
 </script>
 
 <template>
-  <div class="base-button" :class="[shadowColor, { hover: isHover, 'dark-bg': isDarkBg }]">
+  <div
+    class="base-button"
+    :class="[shadowColor, { hover: isHover, 'dark-bg': isDarkBg, 'mobile-view': !isDesktop }]"
+  >
     <FontAwesomeIcon
       v-if="isFrontIcon"
       :icon="frontIcon"
@@ -59,6 +66,7 @@ defineProps({
 
 <style scoped lang="scss">
 .base-button {
+  text-wrap: nowrap;
   width: fit-content;
   min-height: $button-height;
   display: flex;
@@ -101,6 +109,12 @@ defineProps({
       color: $white;
       box-shadow: 5px 5px 0 $color;
     }
+  }
+
+  &.mobile-view {
+    min-height: 40px;
+    padding: 0 10px;
+    font-size: $font-size-sm;
   }
 }
 </style>

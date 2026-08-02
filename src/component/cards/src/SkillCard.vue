@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { useDevice } from '@/services/viewService'
+
 import { BaseCard } from '@/component/cards'
 import { BaseTag } from '@/component/tags'
 
@@ -24,33 +26,37 @@ defineProps({
     default: '',
   },
 })
+
+const { isDesktop } = useDevice()
+
+const skillTags = ['HTML', 'CSS', 'TypeScript', 'SASS', 'VUE3', 'PostgreSQL']
+
+const toolTags = ['GitHub Desktop', 'Trae IDE', 'Visual Studio Code', 'Canva', 'Figma']
 </script>
 
 <template>
-  <BaseCard color="purple">
+  <BaseCard color="purple" :class="{ 'mobile-view': !isDesktop }">
     <span v-if="title" class="title">{{ title }}</span>
     <span v-if="text" class="text">{{ text }}</span>
     <div class="tags">
-      <BaseTag icon="fa-brands fa-html5" text="HTML5" color="orange" />
-      <BaseTag icon="fa-brands fa-css3" text="CSS3" color="blue"/>
-      <BaseTag icon="fa-brands fa-typescript" text="TypeScript" color="blue" />
-      <BaseTag icon="fa-brands fa-sass" text="SASS" color="purple" />
-      <BaseTag icon="fa-brands fa-vuejs" text="VUE3" color="green" />
-      <BaseTag icon="fa-brands fa-postgresql" text="PostgreSQL" color="blue" />
+      <BaseTag v-for="tag in skillTags" :key="tag" :name="tag" />
     </div>
     <span v-if="secTitle" class="sec-title">{{ secTitle }}</span>
     <span v-if="secText" class="sec-text">{{ secText }}</span>
     <div class="tags">
-      <BaseTag icon="fa-brands fa-github" text="GitHub Desktop" color="purple" :is-dark="true" />
-      <BaseTag icon="fa-solid fa-code" text="Trae IDE" color="purple" :is-dark="true" />
-      <BaseTag icon="fa-solid fa-code" text="Visual Studio Code" color="blue" :is-dark="true" />
-      <BaseTag icon="fa-solid fa-wand-magic-sparkles" text="Canva" color="blue" :is-dark="true" />
-      <BaseTag icon="fa-brands fa-figma" text="Figma" color="purple" :is-dark="true" />
+      <BaseTag v-for="tag in toolTags" :key="tag" :name="tag" />
     </div>
   </BaseCard>
 </template>
 
 <style scoped lang="scss">
+.mobile-view {
+  .title,
+  .sec-title {
+    font-size: $font-size;
+  }
+}
+
 .title,
 .sec-title {
   font-size: $font-size-xl;

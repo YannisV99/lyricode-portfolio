@@ -2,6 +2,7 @@
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import type { PropType } from 'vue'
 
+import { useDevice } from '@/services/viewService'
 import type { SegmentInterface } from '@/interfaces'
 
 const props = defineProps({
@@ -14,6 +15,8 @@ const props = defineProps({
     default: () => [],
   },
 })
+
+const { isDesktop } = useDevice()
 
 const emits = defineEmits<{
   (e: 'update:modelValue', value: string | number): void
@@ -28,7 +31,7 @@ const handleSelect = (value: string | number) => {
 </script>
 
 <template>
-  <div class="base-segment">
+  <div class="base-segment" :class="{ 'mobile-view': !isDesktop }">
     <button
       v-for="item in options"
       :key="item.value"
@@ -79,6 +82,17 @@ const handleSelect = (value: string | number) => {
 
     .icon {
       font-size: $font-size-sm;
+    }
+  }
+
+  &.mobile-view {
+    display: flex;
+    margin-bottom: 20px;
+
+    .segment-item {
+      flex: 1;
+      padding: 10px;
+      font-size: $font-size-xs;
     }
   }
 }

@@ -1,11 +1,17 @@
 <script setup lang="ts">
+import { useDevice } from '@/services/viewService'
+import { useI18n } from 'vue-i18n';
+
 import Avatar from '@/assets/images/avatar.png'
 
 import { BaseButton } from '@/component/buttons'
+
+const { isDesktop } = useDevice()
+const { t } = useI18n()
 </script>
 
 <template>
-  <div class="avatar-card">
+  <div class="avatar-card" :class="{ 'mobile-view': !isDesktop }">
     <div class="avatar-container">
       <img :src="Avatar" alt="Yannis 3D Avatar" class="image" />
     </div>
@@ -13,7 +19,7 @@ import { BaseButton } from '@/component/buttons'
       class="small-card"
       shadow-color="blue"
       :is-front-icon="false"
-      title="Ambition. Practice. Value."
+      :title="t('avatar.title')"
       :is-hover="false"
       :is-dark-bg="true"
     />
@@ -54,6 +60,8 @@ import { BaseButton } from '@/component/buttons'
 
     .image {
       height: $image-height;
+      max-width: 100%;
+      object-fit: contain;
     }
   }
 
@@ -63,6 +71,25 @@ import { BaseButton } from '@/component/buttons'
     bottom: 70px;
     z-index: 3;
     animation: floaty 4.8s ease-in-out infinite reverse;
+  }
+
+  &.mobile-view {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .image {
+      height: 100%;
+      max-height: 450px;
+      width: auto;
+      margin: 0 auto;
+    }
+
+    .small-card {
+      right: 20px;
+      bottom: 20px;
+    }
   }
 }
 
