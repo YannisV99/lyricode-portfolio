@@ -13,6 +13,11 @@ import {
   faArrowRight,
   faFilm,
   faArrowLeft,
+  faLanguage,
+  faUserTie,
+  faUser,
+  faKey,
+  faChartSimple,
 } from '@fortawesome/free-solid-svg-icons'
 
 import {
@@ -42,6 +47,11 @@ library.add(
     faArrowRight,
     faFilm,
     faArrowLeft,
+    faLanguage,
+    faUserTie,
+    faUser,
+    faKey,
+    faChartSimple,
 
     faHtml5,
     faCss3,
