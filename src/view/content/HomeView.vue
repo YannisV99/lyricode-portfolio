@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import type { ProjectInterface } from '@/interfaces'
+import { useDevice } from '@/services/viewService'
+import { useI18n } from 'vue-i18n'
 
 import { AboutCard, AvatarCard, HeroCard, ProjectCard, SkillCard } from '@/component/cards'
 import { BaseTag } from '@/component/tags'
@@ -7,52 +9,39 @@ import { BaseButton } from '@/component/buttons'
 import { PageTitle } from '@/component/labels'
 import { BaseGrid } from '@/component/grids'
 
+const { isDesktop } = useDevice()
+const { t } = useI18n()
+
 const projectList: ProjectInterface[] = [
   {
     id: 'lock-n-roll',
-    title: 'Smart Locker System',
+    title: t('projectList.lNR.title'),
     color: 'blue',
     brandColor: 'l-n-r',
-    brandName: 'LOCK & ROLL',
-    description:
-      'Successfully developed and deployed the entire front-end ecosystem for a smart locker system, including a Kiosk Web interface optimized for touch interaction, a real-time User Web app for billing status, and a comprehensive Admin Dashboard for operational monitoring. Focused on component reusability and bulletproof error handling.',
-    tagList: [
-      'VUE3',
-      'TypeScript',
-      'Multi-Platform UI',
-      'Component Architecture',
-      'Error Handling',
-    ],
+    brandName: t('projectList.lNR.brandName'),
+    description: t('projectList.lNR.description'),
+    tagList: ['VUE3', 'TypeScript', 'Translation', 'Auth Session'],
   },
   {
     id: 'splinergy',
-    title: 'Smart Energy Meter System',
+    title: t('projectList.splinergy.title'),
     color: 'orange',
     brandColor: 'splinergy',
-    brandName: 'SPLINERGY',
-    description:
-      'Responsible for the interface design and function development of Smart Energy Meter for rental housing...',
-    tagList: ['Vue3', 'TypeScript', 'Energy Monitoring', 'Dashboard'],
+    brandName: t('projectList.splinergy.brandName'),
+    description: t('projectList.splinergy.description'),
+    tagList: ['VUE3', 'TypeScript', 'Data Visualization', 'Admin & Client'],
   },
 ]
 </script>
 
 <template>
-  <div class="home">
+  <div class="home" :class="{ 'mobile-view': !isDesktop }">
     <HeroCard :left="true" :right="true">
       <template #left>
-        <BaseTag icon="fa-solid fa-star" text="Frontend Engineer" color="yellow" />
+        <BaseTag name="Star" />
         <div class="hero-text">
-          <span class="hero-title"
-            >Every little step makes the big stage. Working hard for that 1% value. I am the
-            creator.</span
-          >
-          <span class="hero-description"
-            >Hi, I'm Yannis Voo. I am a Frontend Engineer. I have experience written "Smart Locker"
-            for Residence, Exhibition Halls, and Bus Terminals, and I have also been responsible for
-            the interface design and function development of "Smart Energy Meter" for rental
-            housing.</span
-          >
+          <span class="hero-title">{{ t('hero.title') }}</span>
+          <span class="hero-description">{{ t('hero.description') }}</span>
         </div>
       </template>
       <template #right>
@@ -61,15 +50,20 @@ const projectList: ProjectInterface[] = [
     </HeroCard>
 
     <div class="section">
-      <PageTitle title="About Me" />
+      <PageTitle :title="t('pageTitle.about.aboutMe')" />
       <BaseGrid>
         <AboutCard id="about" />
-        <SkillCard id="skills" color="purple" title="Skills" sec-title="Tools" />
+        <SkillCard
+          id="skills"
+          color="purple"
+          :title="t('pageTitle.about.skills')"
+          :sec-title="t('pageTitle.about.tools')"
+        />
       </BaseGrid>
     </div>
 
     <div class="section" id="projects">
-      <PageTitle title="Projects" />
+      <PageTitle :title="t('pageTitle.projects')" />
       <BaseGrid>
         <ProjectCard
           v-for="project in projectList"
@@ -88,27 +82,35 @@ const projectList: ProjectInterface[] = [
     <div class="section" id="contact">
       <PageTitle title="Contact Me" />
       <div class="tags">
-        <BaseButton
-          :is-front-icon="true"
-          front-icon="fa-brands fa-instagram"
-          :is-dark-bg="true"
-          shadow-color="purple"
-          :is-transform="false"
-        />
-        <BaseButton
-          :is-front-icon="true"
-          front-icon="fa-brands fa-github"
-          :is-dark-bg="true"
-          shadow-color="purple"
-          :is-transform="false"
-        />
-        <BaseButton
-          :is-front-icon="true"
-          front-icon="fa-brands fa-whatsapp"
-          :is-dark-bg="true"
-          shadow-color="green"
-          :is-transform="false"
-        />
+        <a href="https://www.instagram.com/lyricode_8" target="_blank">
+          <BaseButton
+            :is-front-icon="true"
+            front-icon="fa-brands fa-instagram"
+            :is-dark-bg="true"
+            shadow-color="pink"
+            :is-transform="false"
+          />
+        </a>
+
+        <a href="https://github.com/YannisV99" target="_blank">
+          <BaseButton
+            :is-front-icon="true"
+            front-icon="fa-brands fa-github"
+            :is-dark-bg="true"
+            shadow-color="purple"
+            :is-transform="false"
+          />
+        </a>
+
+        <a href="https://wa.me/109368129" target="_blank">
+          <BaseButton
+            :is-front-icon="true"
+            front-icon="fa-brands fa-whatsapp"
+            :is-dark-bg="true"
+            shadow-color="green"
+            :is-transform="false"
+          />
+        </a>
       </div>
     </div>
   </div>
@@ -139,6 +141,23 @@ const projectList: ProjectInterface[] = [
       font-size: $font-size-lg;
       line-height: 1.5;
     }
+  }
+
+  &.mobile-view {
+    margin-top: 10px;
+    gap: 20px;
+
+    .hero-title {
+      font-size: $font-size-2xl;
+    }
+
+    .hero-description {
+      font-size: $font-size;
+    }
+  }
+
+  .section {
+    gap: 10px;
   }
 }
 
