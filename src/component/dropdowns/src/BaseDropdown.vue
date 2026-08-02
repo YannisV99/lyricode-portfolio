@@ -16,10 +16,12 @@ const close = () => {
 <template>
   <div class="base-dropdown">
     <div class="base-dropdown-container" @click="toggle">
-      <FontAwesomeIcon
-        :icon="toggleIsOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'"
-        class="icon"
-      />
+      <slot name="trigger" :is-open="toggleIsOpen">
+        <FontAwesomeIcon
+          :icon="toggleIsOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'"
+          class="icon"
+        />
+      </slot>
     </div>
     <div class="dropdown-menu" v-if="toggleIsOpen">
       <slot :close="close"></slot>
