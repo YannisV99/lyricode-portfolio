@@ -42,7 +42,7 @@ export const getLockNRollConfig = (t: (key: string) => string): ProjectDetailInt
     },
     {
       id: 'kiosk',
-      label: t('segment.kisok'),
+      label: t('segment.kiosk'),
       overview: {
         description: t('projectDetailList.lNR.kiosk.description'),
         solved: Array.from({ length: 4 }, (_, i) =>

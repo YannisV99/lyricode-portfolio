@@ -1,9 +1,13 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
+</script>
 
 <template>
   <div class="base-footer">
     <span class="copy-right-text">@ 2026 LyriCode.</span>
-    <span class="nav-link">Back to Top</span>
+    <span class="nav-link">{{ t('nav.backToTop') }}</span>
   </div>
 </template>
 

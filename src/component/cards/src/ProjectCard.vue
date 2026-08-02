@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { PropType } from 'vue'
 import { useRouter } from 'vue-router'
+import { useI18n } from 'vue-i18n'
 
 import { useDevice } from '@/services/viewService'
 
@@ -41,6 +42,7 @@ const props = defineProps({
 
 const router = useRouter()
 const { isDesktop } = useDevice()
+const { t } = useI18n()
 
 const handleNavDetail = () => {
   router.push({
@@ -65,7 +67,7 @@ const handleNavDetail = () => {
         <BaseButton
           shadow-color="white"
           :is-front-icon="false"
-          title="Check Details"
+          :title="t('button.checkDetails')"
           :is-dark-bg="true"
           :is-back-icon="true"
           back-icon="fa-solid fa-arrow-right"

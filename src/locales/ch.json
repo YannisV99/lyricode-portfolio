@@ -1,3 +1,219 @@
 {
-    
+  "nav": {
+    "about": "关于我",
+    "projects": "项目",
+    "skills": "技能",
+    "contact": "联系",
+    "backToTop": "返回顶部"
+  },
+  "career": {
+    "fe": "前端工程师"
+  },
+  "hero": {
+    "title": "每一步都重要，我正在为1%的值而努力。我是创作者。",
+    "description": "我是Yannis Voo，我是一个前端工程师。我在住家、展览厅和公交站编写了'智能锁系统'，我也负责了'智能电表系统'的界面设计和功能开发。"
+  },
+  "avatar": {
+    "title": "目标。实践。价值。"
+  },
+  "pageTitle": {
+    "about": {
+      "aboutMe": "关于我",
+      "aboutText1": "我是一个前端工程师，我不建议编写硬编码的代码。我的目标是编写干净的组件结构，使未来的维护容易，并构建平滑的网页体验。",
+      "aboutText2": "我在吉隆坡。在繁忙的世界中，我选择先停止并思考一下。我相信在我们开始之前，我们必须知道我们的真正目标，以便我们今天构建的内容能让明天更简单。",
+      "skills": "技能",
+      "tools": "工具"
+    },
+    "projects": "项目",
+    "contact": "联系",
+    "overview": "项目概述",
+    "solved": "项目解决的问题",
+    "highlights": "项目亮点功能",
+    "showcase": "展示项目"
+  },
+  "projectList": {
+    "lNR": {
+      "title": "智能锁系统",
+      "brandName": "LOCK & ROLL",
+      "description": "我构建并部署了所有智能锁的前端页面（自助机台Kiosk、用户前端和管理员面板），关注可重用的代码和防止系统错误。"
+    },
+    "splinergy": {
+      "title": "智能电表系统",
+      "brandName": "SPLINERGY",
+      "description": "我设计并开发了智能电表的网页，使它容易跟踪实时功率使用和检查账单。"
+    }
+  },
+  "projectDetailList": {
+    "lNR": {
+      "description": "我开发并部署了智能锁系统的前端生态系统，包括优化自助机台Kiosk的网页、响应式用户前端和全面的运营仪表板。关注组件的可重用性和错误处理。",
+      "statusBilling": {
+        "description": "用户可以轻松检查他们的智能锁编号、密码和总租赁时间。它为用户提供了一个清晰的账单视图，并允许他们下载PDF收据。",
+        "solved": {
+          "s1": "忘记智能锁密码",
+          "s2": "收据下载问题",
+          "s3": "超时成本透明",
+          "s4": "无效序列号"
+        },
+        "highlights": {
+          "h1": "状态跟踪",
+          "h1Desc": "根据用户需求显示已分配的智能锁、密码和精确的使用时间。",
+          "h2": "可导出PDF收据",
+          "h2Desc": "完成的项目账单摘要，一键生成PDF收据，方便保存。",
+          "h3": "错误处理",
+          "h3Desc": "友好的回退屏幕，用于无效序列号或缺失记录。"
+        },
+        "showcase": {
+          "showcase1": "已完成会话视图（已支持）",
+          "showcase2": "详细账单和PDF 下载",
+          "showcase3": "无效序列号 & 404 回退屏幕"
+        }
+      },
+      "kiosk": {
+        "description": "自助机台Kiosk的网页，用于快速、方便地进行智能锁的存放和领取。",
+        "solved": {
+          "s1": "用户隐私泄露",
+          "s2": "触摸误点击",
+          "s3": "支付超时控制",
+          "s4": "多语言支持"
+        },
+        "highlights": {
+          "h1": "触摸优先设计",
+          "h1Desc": "大尺寸可点击区域，并配有虚拟键盘。",
+          "h2": "闲置自动重置",
+          "h2Desc": "离开一段时间后自动清空画面，防止信息泄漏。"
+        },
+        "showcase": {
+          "showcase1": "实体触摸屏互动演示",
+          "showcase2": "身份验证与智能输入",
+          "showcase3": "刷卡支付动画效果"
+        }
+      },
+      "admin": {
+        "description": "智能锁管理员网页，用于查看智能锁状态、管理团队成员和编辑基本设置。",
+        "solved": {
+          "s1": "状态可见性",
+          "s2": "数据过载",
+          "s3": "成员和角色管理"
+        },
+        "highlights": {
+          "h1": "智能锁实时状态",
+          "h1Desc": "一目了然查看门锁开关状态与网络连接情况。",
+          "h2": "成员和角色管理",
+          "h2Desc": "轻松编辑团队成员详细信息，分配角色并更新基本描述。",
+          "h3": "可定义表格列数",
+          "h3Desc": "用户可以根据需要显示或隐藏特定的表格列，自动保存偏好设置。"
+        },
+        "showcase": {
+          "showcase1": "管理员仪表盘",
+          "showcase2": "订单详情",
+          "showcase3": "订单表格"
+        }
+      }
+    },
+    "splinergy": {
+      "description": "智能电表管理员网页，用于跟踪智能电表的实时功率使用和检查账单。",
+      "superAdmin": {
+        "description": "智能电表超级管理员网页，提供完整的系统管理控制，包括跟踪系统范围内的使用和支付、覆盖硬件配置。",
+        "solved": {
+          "s1": "复杂的多级跟踪系统",
+          "s2": "未监控的电压和电流数据",
+          "s3": "数据可视化工具"
+        },
+        "highlights": {
+          "h1": "多级使用和支付跟踪",
+          "h1Desc": "监控智能电表在不同站点、房间和用户之间的实时功率使用和账单记录。",
+          "h2": "硬件安全和参数控制",
+          "h2Desc": "远程配置开关安全限制，包括额定电流、电流漏电、最小电压和最大电压。",
+          "h3": "24小时设备状态时间线",
+          "h3Desc": "在24小时内监控智能电表的在线和离线状态变化，帮助快速定位连接问题。"
+        },
+        "showcase": {
+          "showcase1": "超级管理员仪表板",
+          "showcase2": "开关详情视图"
+        }
+      },
+      "admin": {
+        "description": "智能电表管理员网页，用于管理智能电表、检查智能电表的实时功率使用和设置智能电表。",
+        "solved": {
+          "s1": "桌面端限制",
+          "s2": "难以跟踪的使用",
+          "s3": "数据可视化"
+        },
+        "highlights": {
+          "h1": "响应式跨设备支持",
+          "h1Desc": "在智能手机和桌面端上优化，允许管理员在任何地方管理智能电表。",
+          "h2": "简化智能电表和租户设置",
+          "h2Desc": "只需几个步骤即可添加智能电表、创建房间和绑定租户账号。",
+          "h3": "实时使用和智能电表控制权限",
+          "h3Desc": "管理员可以实时查看智能电表的实时功率使用和设置智能电表的参数。"
+        },
+        "showcase": {
+          "showcase1": "管理员仪表板",
+          "showcase2": "智能电表、房间和租户列表"
+        }
+      },
+      "client": {
+        "description": "智能电表客户端网页，用于查看智能电表的实时功率使用和支付账单。",
+        "solved": {
+          "s1": "静态充值UI",
+          "s2": "缺失联系房东功能",
+          "s3": "固定尺寸排版"
+        },
+        "highlights": {
+          "h1": "手机优先的响应式设计",
+          "h1Desc": "以手机体验为核心打造，完美适配各种大小的屏幕。",
+          "h2": "动效充值界面",
+          "h2Desc": "搭配流畅的微动效反馈，带来丝滑顺畅的操作体验。",
+          "h3": "一键联系房东",
+          "h3Desc": "在应用内即可查看房间详情并直接发起沟通。"
+        },
+        "showcase": {
+          "showcase1": "客户端仪表盘",
+          "showcase2": "动画充值",
+          "showcase3": "房间详情 & 联系房东"
+        }
+      }
+    }
+  },
+  "tagList": {
+    "vue": "VUE 3",
+    "css": "CSS3",
+    "sass": "SCSS",
+    "typeScript": "TypeScript",
+    "html": "HTML5",
+    "postgres": "PostgreSQL",
+    "githubDesktop": "GitHub桌面端",
+    "trae": "Trae IDE",
+    "vsc": "Visual Studio Code",
+    "canva": "Canva",
+    "figma": "Figma",
+    "json": "JSON",
+    "responsiveDesign": "响应式设计",
+    "pinia": "Pinia",
+    "restfulApi": "RESTful API",
+    "errorHandling": "错误处理",
+    "i18n": "国际化",
+    "postman": "Postman",
+    "jwt": "JWT",
+    "dataVisualization": "数据可视化",
+    "superAdmin": "超级管理员",
+    "adminNClient": "管理员和客户端",
+    "clientUser": "客户端用户",
+    "authSession": "账号登录与安全管理",
+    "userManagement": "用户和角色管理"
+  },
+  "segment": {
+    "statusBilling": "状态和账单网页",
+    "kiosk": "自助机台Kiosk网页",
+    "admin": "管理员网页",
+    "superAdmin": "超级管理员网页",
+    "client": "客户端网页"
+  },
+  "button": {
+    "checkDetails": "查看详情",
+    "viewOfficialWebsite": "查看官方网站",
+    "backToAllProjects": "返回所有项目",
+    "addScreenshotOrVideo": "添加截图或视频",
+    "clickToViewFullScreen": "点击全屏查看"
+  }
 }

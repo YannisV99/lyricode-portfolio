@@ -3,7 +3,8 @@
     "about": "About",
     "projects": "Projects",
     "skills": "Skills",
-    "contact": "Contact"
+    "contact": "Contact",
+    "backToTop": "Back to Top"
   },
   "career": {
     "fe": "Frontend Engineer"
@@ -24,7 +25,11 @@
       "tools": "Tools"
     },
     "projects": "Projects",
-    "contact": "Contact Me"
+    "contact": "Contact Me",
+    "overview": "Overview",
+    "solved": "What this page had to solve",
+    "highlights": "Highlights",
+    "showcase": "UI & Animation Showcase"
   },
   "projectList": {
     "lNR": {
@@ -203,5 +208,12 @@
     "admin": "Admin Web",
     "superAdmin": "Super Admin Web",
     "client": "Client Web"
+  },
+  "button": {
+    "checkDetails": "Check Details",
+    "viewOfficialWebsite": "View Official Website",
+    "backToAllProjects": "Back to All Projects",
+    "addScreenshotOrVideo": "Add Screenshot or Video",
+    "clickToViewFullScreen": "Click to View Full Screen"
   }
 }

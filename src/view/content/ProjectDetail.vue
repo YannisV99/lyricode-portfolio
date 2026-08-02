@@ -107,7 +107,7 @@ watch(
             <BaseButton
               shadow-color="blue"
               :is-front-icon="false"
-              title="View Official Website"
+              :title="t('button.viewOfficialWebsite')"
               :is-back-icon="true"
               back-icon="fa-solid fa-arrow-right"
             />
@@ -122,13 +122,13 @@ watch(
 
     <!-- Overview -->
     <div v-if="currentSegment" class="section">
-      <PageTitle title="Overview" />
+      <PageTitle :title="t('pageTitle.overview')" />
       <BaseGrid>
         <BaseCard color="blue">
           <span class="description">{{ currentSegment.overview.description }}</span>
         </BaseCard>
         <BaseCard color="purple">
-          <span class="card-title">What this page had to solve</span>
+          <span class="card-title">{{ t('pageTitle.solved') }}</span>
           <div class="tags">
             <BaseTag v-for="tag in currentSegment.overview.solved" :key="tag" :name="tag" />
           </div>
@@ -138,7 +138,7 @@ watch(
 
     <!-- Highlights -->
     <div v-if="currentSegment" class="section">
-      <PageTitle title="Highlights" />
+      <PageTitle :title="t('pageTitle.highlights')" />
       <BaseGrid>
         <BaseCard color="yellow" v-for="item in currentSegment.highlights" :key="item.title">
           <span class="highlight-title">{{ item.title }}</span>
@@ -149,7 +149,7 @@ watch(
 
     <!-- UI & Animation Showcase -->
     <div v-if="currentSegment" class="section">
-      <PageTitle title="UI & Animation Showcase" />
+      <PageTitle :title="t('pageTitle.showcase')" />
       <BaseGrid>
         <BaseCard v-for="showcase in currentSegment.showcase" :key="showcase.title" color="blue">
           <div
@@ -175,12 +175,12 @@ watch(
 
             <div class="overlay-hint">
               <FontAwesomeIcon icon="fa-solid fa-expand" class="expand-icon" />
-              <span>Click to view full screen</span>
+              <span>{{ t('button.clickToViewFullScreen') }}</span>
             </div>
           </div>
           <div v-else class="media-placeholder">
             <FontAwesomeIcon icon="fa-solid fa-film" class="icon" />
-            <span>Add screenshoe or video</span>
+            <span>{{ t('button.addScreenshotOrVideo') }}</span>
           </div>
           <span class="showcase-title">{{ showcase.title }}</span>
         </BaseCard>
@@ -217,7 +217,7 @@ watch(
 
     <div class="back-button">
       <BaseButton
-        title="Back to All Projects"
+        :title="t('button.backToAllProjects')"
         @click="handleBack"
         shadow-color="blue"
         front-icon="fa-solid fa-arrow-left"

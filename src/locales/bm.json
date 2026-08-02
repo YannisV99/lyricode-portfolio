@@ -1,3 +1,221 @@
 {
-    
+  "nav": {
+    "about": "Tentang",
+    "projects": "Projek",
+    "skills": "Kemahiran",
+    "contact": "Hubungi",
+    "backToTop": "Kembali ke Atas"
+  },
+  "career": {
+    "fe": "Jurutera Frontend"
+  },
+  "hero": {
+    "title": "Setiap langkah kecil membina pentas besar. Berusaha keras untuk nilai 1% itu. Saya adalah penciptanya.",
+    "description": "Hai, saya Yannis Voo. Saya seorang Jurutera Frontend. Saya ada pengalaman membina 'Smart Locker' untuk Kediaman, Dewan Pameran, dan Terminal Bas, dan saya juga bertanggungjawab untuk reka bentuk antara muka dan pembangunan fungsi 'Smart Energy Meter' untuk rumah sewa."
+  },
+  "avatar": {
+    "title": "Ambisi. Amalan. Nilai."
+  },
+  "pageTitle": {
+    "about": {
+      "aboutMe": "Tentang Saya",
+      "aboutText1": "Saya seorang Jurutera Frontend yang tidak mencadangkan penulisan kod keras. Matlamat saya mudah: tulis struktur komponen yang bersih untuk memudahkan penyelenggaraan masa depan, dan bina pengalaman web yang benar-benar lancar.",
+      "aboutText2": "Tinggal di KL. Di dunia yang sibuk, saya memilih untuk berhenti dan berfikir terlebih dahulu. Saya percaya kita mesti mengetahui matlamat sebenar kita sebelum bertindak, supaya apa yang kita bina hari ini akan kekal kuat esok.",
+      "skills": "Kemahiran",
+      "tools": "Alatan"
+    },
+    "projects": "Projek",
+    "contact": "Hubungi Saya",
+    "overview": "Gambaran Keseluruhan",
+    "solved": "Apa yang perlu diselesaikan oleh laman ini",
+    "highlights": "Ciri-ciri Unggul",
+    "showcase": "Pameran UI & Animasi"
+  },
+  "projectList": {
+    "lNR": {
+      "title": "Sistem Locker Pintar",
+      "brandName": "LOCK & ROLL",
+      "description": "Membina dan menggunakan semua halaman front-end untuk locker pintar (Kiosk Sentuh, Aplikasi Pengguna, dan Panel Admin), memfokuskan pada kod boleh guna semula dan pencegahan ralat sistem."
+    },
+    "splinergy": {
+      "title": "Sistem Meter Tenaga Pintar",
+      "brandName": "SPLINERGY",
+      "description": "Mereka bentuk dan membangunkan antara muka untuk meter tenaga pintar di rumah sewa, memudahkan pemantauan penggunaan kuasa masa nyata dan semakan bil."
+    }
+  },
+  "projectDetailList": {
+    "lNR": {
+      "description": "Berjaya membangun dan menggunakan keseluruhan ekosistem front-end untuk sistem locker pintar, termasuk antara muka Web Kiosk yang dioptimumkan untuk interaksi sentuh, aplikasi Web Pengguna yang responsif untuk status bil, dan Papan Pemuka Admin yang menyeluruh untuk pemantauan operasi. Memfokuskan pada kebolehgunaan semula komponen dan pengendalian ralat.",
+      "statusBilling": {
+        "description": "Web Status & Bil di mana pengguna boleh menyemak nombor locker, kata laluan corak, dan jumlah masa sewaan dengan mudah. Ia memberikan pandangan jelas tentang semua caj dan membolehkan pengguna memuat turun resit PDF.",
+        "solved": {
+          "s1": "Petak / Kata Laluan Terlupa",
+          "s2": "Muat Turun Resit PDF",
+          "s3": "Ketelusan Kos Masa Tambahan",
+          "s4": "Nombor Siri Tidak Sah"
+        },
+        "highlights": {
+          "h1": "Pengesanan Status Dinamik",
+          "h1Desc": "Memaparkan petak yang diberikan, kata laluan corak, dan tempoh penggunaan tepat apabila diminta.",
+          "h2": "Resit PDF Boleh Dieksport",
+          "h2Desc": "Ringkasan bil terperinci yang jelas dengan penjanaan PDF sekali klik untuk penyimpanan mudah.",
+          "h3": "Pengendalian Ralat yang Teguh",
+          "h3Desc": "Skrin sandaran mesra untuk nombor siri tidak sah atau rekod yang tiada."
+        },
+        "showcase": {
+          "showcase1": "Paparan Sesi Selesai (Sokongan Aktif)",
+          "showcase2": "Bil Terperinci & Muat Turun PDF",
+          "showcase3": "Siri Tidak Sah & Sandaran 404"
+        }
+      },
+      "kiosk": {
+        "description": "Web Kiosk berasaskan sentuh yang direka untuk deposit dan pengeluaran locker yang cepat dan mudah.",
+        "solved": {
+          "s1": "Kebocoran Privasi Pengguna",
+          "s2": "Salah Klik Sentuhan",
+          "s3": "Kawalan Had Masa Pembayaran",
+          "s4": "Kebolehcapaian Bahasa"
+        },
+        "highlights": {
+          "h1": "Reka Bentuk Berasaskan Sentuh",
+          "h1Desc": "Sasaran interaktif yang besar dengan penyepaduan papan kekunci maya.",
+          "h2": "Set Semula Sesi Automatik",
+          "h2Desc": "Melindungi privasi pengguna dengan membersihkan keadaan skrin tidak aktif secara automatik."
+        },
+        "showcase": {
+          "showcase1": "Demo Interaksi Kiosk Fizikal",
+          "showcase2": "Pengesahan Pengguna & Aliran Input Pintar",
+          "showcase3": "Aliran Pembayaran Pembaca Kad Animasi"
+        }
+      },
+      "admin": {
+        "description": "Web Admin Lock & Roll untuk melihat status locker, mengurus ahli pasukan, dan mengedit tetapan asas.",
+        "solved": {
+          "s1": "Keterlihatan Status",
+          "s2": "Maklumat Data Terlalu Banyak",
+          "s3": "Pengurusan Ahli & Peranan"
+        },
+        "highlights": {
+          "h1": "Status Locker & Petak",
+          "h1Desc": "Gambaran keseluruhan status locker fizikal semasa dan ketersediaan petak.",
+          "h2": "Pengurusan Ahli & Peranan",
+          "h2Desc": "Mengedit butiran ahli pasukan dengan mudah, memberikan peranan, dan mengemaskini penerangan asas.",
+          "h3": "Lajur Jadual Boleh Disesuaikan",
+          "h3Desc": "Membolehkan pengguna menunjukkan atau menyembunyikan lajur jadual tertentu, menyimpan keutamaan secara automatik ke localStorage."
+        },
+        "showcase": {
+          "showcase1": "Papan Pemuka Pemantauan Admin",
+          "showcase2": "Paparan Butiran Pesanan",
+          "showcase3": "Jadual Pesanan"
+        }
+      }
+    },
+    "splinergy": {
+      "description": "Membangunkan Web Super Admin untuk pengesanan dan analitik meter tenaga pintar, sambil mereka bentuk semula UI untuk aplikasi web Admin (Ejen/Pemilik) dan Pengguna (Pelanggan) untuk meningkatkan pengalaman pengguna. Memfokuskan pada kompos modular, seni bina jenis selamat, dan pengendalian ralat yang jelas di seluruh ekosistem.",
+      "superAdmin": {
+        "description": "Laman web Splinergy Super Admin dengan kawalan pentadbiran penuh untuk mengurus tetapan seluruh sistem, mengesan penggunaan dan pembayaran, dan menetapkan semula konfigurasi perkakasan.",
+        "solved": {
+          "s1": "Pengesanan Berbilang Tahap yang Kompleks",
+          "s2": "Voltan & Arus Tidak Dipantau",
+          "s3": "Visualisasi Data"
+        },
+        "highlights": {
+          "h1": "Pengesanan Penggunaan & Pembayaran Berbilang Tahap",
+          "h1Desc": "Memantau penggunaan elektrik dan rekod bil di seluruh tapak, bilik, dan pengguna individu.",
+          "h2": "Kawalan Keselamatan & Parameter Perkakasan",
+          "h2Desc": "Mengkonfigurasi had keselamatan suis dari jauh, termasuk Arus Dibelanjakan, Kebocoran Arus, Voltan Min, dan Voltan Maks.",
+          "h3": "Jalur Masa Status Peranti 24 Jam",
+          "h3Desc": "Mengesan perubahan status dalam talian dan luar talian sepanjang 24 jam yang lalu dalam carta interaktif untuk membantu mengenal pasti masalah sambungan dengan cepat."
+        },
+        "showcase": {
+          "showcase1": "Papan Pemuka Super Admin",
+          "showcase2": "Paparan Butiran Suis"
+        }
+      },
+      "admin": {
+        "description": "Laman web Splinergy Admin yang responsif untuk Ejen dan Pemilik mengurus harta, menambah penyewa, menyemak penggunaan tenaga, dan menyediakan meter atas desktop dan mudah alih.",
+        "solved": {
+          "s1": "Had Hanya Desktop",
+          "s2": "Penggunaan Sukar Dikesan",
+          "s3": "Penyediaan yang Memakan Masa"
+        },
+        "highlights": {
+          "h1": "Sokongan Rentas Peranti Responsif",
+          "h1Desc": "Dioptimumkan untuk kedua-dua telefon pintar dan desktop, membolehkan Ejen mengurus harta semasa dalam perjalanan.",
+          "h2": "Penyediaan Harta & Penyewa yang Dipermudahkan",
+          "h2Desc": "Menambah harta dengan mudah, mencipta bilik, dan mengikat akaun penyewa dalam beberapa langkah mudah sahaja.",
+          "h3": "Kawalan Penggunaan & Meter Langsung",
+          "h3Desc": "Mengesan penggunaan kuasa penyewa yang dikemas kini dan konfigurasi meter pelarasan pantas."
+        },
+        "showcase": {
+          "showcase1": "Papan Pemuka Admin",
+          "showcase2": "Senarai Harta, Bilik & Penyewa"
+        }
+      },
+      "client": {
+        "description": "Aplikasi web berasaskan mudah alih yang direka untuk memberikan penyewa keterlihatan penuh ke atas butiran bilik, penggunaan elektrik, dan pembayaran mereka.",
+        "solved": {
+          "s1": "UI Tambah Nilai Statik",
+          "s2": "Hubungan yang Tidak Bersepadu",
+          "s3": "Susun Atur Tidak Responsif"
+        },
+        "highlights": {
+          "h1": "Reka Bentuk Responsif Berasaskan Mudah Alih",
+          "h1Desc": "Direka dengan pendekatan berasaskan mudah alih dan gaya UI yang konsisten untuk navigasi lancar pada mana-mana skrin.",
+          "h2": "UI Tambah Nilai Dompet Animasi",
+          "h2Desc": "Termasuk animasi mikro yang lancar semasa tambah nilai dompet untuk memberikan pengalaman pengguna yang menarik.",
+          "h3": "Butiran Bilik & Hubungan Tuan Rumah",
+          "h3Desc": "Membolehkan penyewa menyemak butiran sewaan dan menghubungi tuan rumah mereka dengan segera apabila bantuan diperlukan."
+        },
+        "showcase": {
+          "showcase1": "Papan Pemuka Pelanggan",
+          "showcase2": "Dompet Animasi & UI Tambah Nilai",
+          "showcase3": "Butiran Bilik & Hubungan Tuan Rumah"
+        }
+      }
+    }
+  },
+  "tagList": {
+    "vue": "VUE 3",
+    "css": "CSS3",
+    "sass": "SCSS",
+    "typeScript": "TypeScript",
+    "html": "HTML5",
+    "postgres": "PostgreSQL",
+    "githubDesktop": "Github Desktop",
+    "trae": "Trae IDE",
+    "vsc": "Visual Studio Code",
+    "canva": "Canva",
+    "figma": "Figma",
+    "json": "JSON",
+    "responsiveDesign": "Reka Bentuk Web Responsif (RWD)",
+    "pinia": "Pinia",
+    "restfulApi": "RESTful API",
+    "errorHandling": "Pengendalian Ralat",
+    "i18n": "Pengesantaraan (i18n)",
+    "postman": "Postman",
+    "jwt": "Pengesahan JWT",
+    "dataVisualization": "Visualisasi Data",
+    "superAdmin": "Super Admin",
+    "adminNClient": "Paparan Admin & Pelanggan",
+    "clientUser": "Paparan Pelanggan",
+    "authSession": "Pengurusan Sesi & Token",
+    "userManagement": "Pengurusan Pengguna & Peranan",
+    "energyMonitoring": "Pemantauan Tenaga",
+    "dashboard": "Papan Pemuka"
+  },
+  "segment": {
+    "statusBilling": "Web Status & Bil",
+    "kisok": "Web Kiosk",
+    "admin": "Web Admin",
+    "superAdmin": "Web Super Admin",
+    "client": "Web Pelanggan"
+  },
+  "button": {
+    "checkDetails": "Semak Butiran",
+    "viewOfficialWebsite": "Lihat Laman Web Rasmi",
+    "backToAllProjects": "Kembali ke Semua Projek",
+    "addScreenshotOrVideo": "Tambah Tangkapan Skrin atau Video",
+    "clickToViewFullScreen": "Klik untuk Lihat Skrin Penuh"
+  }
 }

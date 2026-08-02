@@ -80,7 +80,7 @@ const projectList: ProjectInterface[] = [
     </div>
 
     <div class="section" id="contact">
-      <PageTitle title="Contact Me" />
+      <PageTitle :title="t('pageTitle.contact')" />
       <div class="tags">
         <a href="https://www.instagram.com/lyricode_8" target="_blank">
           <BaseButton
