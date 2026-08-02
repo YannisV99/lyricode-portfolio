@@ -30,12 +30,144 @@
     "lNR": {
       "title": "Smart Locker System",
       "brandName": "LOCK & ROLL",
-      "description": "Successfully developed and deployed the entire front-end ecosystem for a smart locker system, including a Kiosk Web interface optimized for touch interaction, a real-time User Web app for billing status, and a comprehensive Admin Dashboard for operational monitoring. Focused on component reusability and bulletproof error handling."
+      "description": "Built and deployed all front-end pages for smart lockers (Touch Kiosk, User App, and Admin Panel), focusing on reusable code and preventing system errors."
     },
     "splinergy": {
       "title": "Smart Energy Meter System",
       "brandName": "SPLINERGY",
-      "description": "Responsible for the interface design and function development of Smart Energy Meter for rental housing..."
+      "description": "Designed and developed the interface for smart energy meters in rental homes, making it easy to track real-time power usage and check bills."
+    }
+  },
+  "projectDetailList": {
+    "lNR": {
+      "description": "Successfully developed and deployed the entire front-end ecosystem for a smart locker system, including a Kiosk Web interface optimized for touch interaction, a responsive User Web app for billing status, and a comprehensive Admin Dashboard for operational monitoring. Focused on component reusability and error handling.",
+      "statusBilling": {
+        "description": "Status & Billing Web where users can easily check their locker number, pattern password, and total rental time. It gives users a clear view of all charges and lets them download a PDF receipt.",
+        "solved": {
+          "s1": "Forgotten Compartment / Passcode",
+          "s2": "Receipt PDF Downloads",
+          "s3": "Overtime Cost Transparency",
+          "s4": "Invalid Serial Number"
+        },
+        "highlights": {
+          "h1": "Dynamic Status Tracking",
+          "h1Desc": "Displays assigned compartment, pattern password, and exact usage duration on demand.",
+          "h2": "Exportable PDF Receipts",
+          "h2Desc": "Clear itemized billing summary with one-click PDF generation for easy saving.",
+          "h3": "Bulletproof Error Handling",
+          "h3Desc": "Friendly fallback screens for invalid serial numbers or missing records."
+        },
+        "showcase": {
+          "showcase1": "Completed Session View (Active Supported)",
+          "showcase2": "Detailed Bill & PDF Download",
+          "showcase3": "Invalid Serial & 404 Fallback"
+        }
+      },
+      "kiosk": {
+        "description": "Touch-first Kiosk Web designed for fast and easy locker deposit and withdrawal.",
+        "solved": {
+          "s1": "User Privacy Leakage",
+          "s2": "Touch Mis-clicks",
+          "s3": "Payment Timeout Control",
+          "s4": "Language Accessibility"
+        },
+        "highlights": {
+          "h1": "Touch-First Design",
+          "h1Desc": "Large interactive targets with virtual keypad integration.",
+          "h2": "Auto Session Reset",
+          "h2Desc": "Protects user privacy by automatically clearing inactive screen states."
+        },
+        "showcase": {
+          "showcase1": "Physical Kiosk Interaction Demo",
+          "showcase2": "User Verification & Smart Input Flow",
+          "showcase3": "Animation Card Reader Payment Flow"
+        }
+      },
+      "admin": {
+        "description": "Lock & Roll Admin Web for viewing locker status, managing team members, and editing basic settings.",
+        "solved": {
+          "s1": "Status Visibility",
+          "s2": "Data Overload",
+          "s3": "Member & Role Management"
+        },
+        "highlights": {
+          "h1": "Locker & Compartment Status",
+          "h1Desc": "Overview of current physical locker status and compartment availability.",
+          "h2": "Member & Role Management",
+          "h2Desc": "Easily edit team member details, assign roles, and update basic descriptions.",
+          "h3": "Customizable Table Columns",
+          "h3Desc": "Allows users to show or hide specific table columns, automatically saving preferences to localStorage."
+        },
+        "showcase": {
+          "showcase1": "Admin Monitoring Dashboard",
+          "showcase2": "Order Detail View",
+          "showcase3": "Order Table"
+        }
+      }
+    },
+    "splinergy": {
+      "description": "Developed the Super Admin Web for smart energy meter tracking and analytics, while redesigning the UI for the Admin (Agent/Owner) and User (Client) web applications to elevate user experience. Focused on modular composables, type-safe architecture, and clear error handling across the entire ecosystem.",
+      "superAdmin": {
+        "description": "Splinergy Super Admin website with full administrative control to manage system-wide settings, track consumption and payments, and override hardware configurations.",
+        "solved": {
+          "s1": "Complex Multi-Level Tracking",
+          "s2": "Unmonitored Voltage & Current",
+          "s3": "Data Visualization"
+        },
+        "highlights": {
+          "h1": "Multi-Level Usage & Payment Tracking",
+          "h1Desc": "Monitors electricity consumption and billing records across sites, rooms, and individual users.",
+          "h2": "Hardware Safety & Parameter Control",
+          "h2Desc": "Remotely configures switch safety limits, including Rated Current, Current Leakage, Min Voltage, and Max Voltage.",
+          "h3": "24-Hour Device Status Timeline",
+          "h3Desc": "Tracks online and offline status changes over the past 24 hours in an interactive chart to help quickly pinpoint connection issues."
+        },
+        "showcase": {
+          "showcase1": "Super Admin Dashboard",
+          "showcase2": "Switch Detail View"
+        }
+      },
+      "admin": {
+        "description": "A responsive Splinergy Admin website for Agents and Owners to manage properties, add tenants, check energy usage, and setup meters on desktop and mobile.",
+        "solved": {
+          "s1": "Desktop-Only Limits",
+          "s2": "Hard-to-Track Usage",
+          "s3": "Time-Consuming Setup"
+        },
+        "highlights": {
+          "h1": "Responsive Cross-Device Support",
+          "h1Desc": "Optimized for both smartphones and desktops, allowing Agents to manage properties on the go.",
+          "h2": "Streamlined Property & Tenant Setup",
+          "h2Desc": "Easily add properties, create rooms, and bind tenant accounts in just a few simple steps.",
+          "h3": "Live Usage & Meter Controls",
+          "h3Desc": "Track updated tenant power consumption and quick-adjust meter configurations."
+        },
+        "showcase": {
+          "showcase1": "Admin Dashboard",
+          "showcase2": "Property, Room & Tenant List"
+        }
+      },
+      "client": {
+        "description": "A mobile-first web app designed to give tenants full visibility over their room details, electricity usage, and payments.",
+        "solved": {
+          "s1": "Static Top-Up UI",
+          "s2": "Disjointed Contact",
+          "s3": "Non-Responsive Layout"
+        },
+        "highlights": {
+          "h1": "Mobile-First Responsive Design",
+          "h1Desc": "Designed with a mobile-first approach and consistent UI styling for seamless navigation on any screen.",
+          "h2": "Animated Wallet Top-Up UI",
+          "h2Desc": "Includes smooth micro-animations during wallet top-ups to deliver an engaging user experience.",
+          "h3": "Room Details & Landlord Contact",
+          "h3Desc": "Allows tenants to check rental details and instantly contact their landlord when assistance is needed."
+        },
+        "showcase": {
+          "showcase1": "Client Dashboard",
+          "showcase2": "Animated Wallet & Top-Up UI",
+          "showcase3": "Room Details & Landlord Contact"
+        }
+      }
     }
   },
   "tagList": {
@@ -58,11 +190,18 @@
     "i18n": "Internationalization (i18n)",
     "postman": "Postman",
     "jwt": "JWT Authentication",
-    "dataAnalytics": "Data Analytics",
+    "dataVisualization": "Data Visualization",
     "superAdmin": "Super Admin",
-    "admin": "Admin",
+    "adminNClient": "Admin & Client View",
     "clientUser": "Client View",
     "authSession": "Session & Token Management",
     "userManagement": "User & Role Management"
+  },
+  "segment": {
+    "statusBilling": "Status & Billing Web",
+    "kisok": "Kiosk Web",
+    "admin": "Admin Web",
+    "superAdmin": "Super Admin Web",
+    "client": "Client Web"
   }
 }
