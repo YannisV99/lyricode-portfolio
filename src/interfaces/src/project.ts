@@ -35,7 +35,7 @@ export interface SubSegmentInterface {
   label: string
   overview: {
     description: string
-    problems: string[]
+    solved: string[]
   }
   highlights: HighlightInterface[]
   showcase: ShowcaseInterface[]
