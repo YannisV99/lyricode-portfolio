@@ -118,16 +118,9 @@ const handleLang = (code: string) => {
     .brand-container {
       display: flex;
       align-items: center;
-      cursor: pointer;
 
       .brand-image {
         height: $nav-height;
-      }
-
-      .brand-text {
-        font-size: $font-size;
-        font-weight: $font-weight;
-        color: $white;
       }
     }
 
