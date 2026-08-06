@@ -2,6 +2,7 @@
 import type { ProjectInterface } from '@/interfaces'
 import { useDevice } from '@/services/viewService'
 import { useI18n } from 'vue-i18n'
+import { computed } from 'vue'
 
 import { AboutCard, AvatarCard, HeroCard, ProjectCard, SkillCard } from '@/component/cards'
 import { BaseTag } from '@/component/tags'
@@ -12,7 +13,7 @@ import { BaseGrid } from '@/component/grids'
 const { isDesktop } = useDevice()
 const { t } = useI18n()
 
-const projectList: ProjectInterface[] = [
+const projectList = computed<ProjectInterface[]>(() => [
   {
     id: 'lock-n-roll',
     title: t('projectList.lNR.title'),
@@ -31,7 +32,7 @@ const projectList: ProjectInterface[] = [
     description: t('projectList.splinergy.description'),
     tagList: ['VUE3', 'TypeScript', 'Data Visualization', 'Admin & Client'],
   },
-]
+])
 </script>
 
 <template>
