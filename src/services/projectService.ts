@@ -174,8 +174,8 @@ export const getSplinergyConfig = (t: (key: string) => string): ProjectDetailInt
         ),
       },
       highlights: [1, 2, 3].map((i) => ({
-        title: t(`projectDetailList.splinergy.client.highlights.h1`),
-        description: t(`projectDetailList.splinergy.client.highlights.h1Desc`),
+        title: t(`projectDetailList.splinergy.client.highlights.h${i}`),
+        description: t(`projectDetailList.splinergy.client.highlights.h${i}Desc`),
       })),
       showcase: [
         {
