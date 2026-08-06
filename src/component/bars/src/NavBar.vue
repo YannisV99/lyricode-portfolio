@@ -27,7 +27,7 @@ const navLinks = computed(() => [
 const languages = [
   { code: 'en', label: 'English', flag: 'https://flagcdn.com/w80/us.png' },
   { code: 'ch', label: '中文', flag: 'https://flagcdn.com/w80/cn.png' },
-  { code: 'bm', label: 'Malay', flag: 'https://flagcdn.com/w80/my.png' },
+  // { code: 'bm', label: 'Malay', flag: 'https://flagcdn.com/w80/my.png' },
 ]
 
 const handleNav = (value: string) => {
