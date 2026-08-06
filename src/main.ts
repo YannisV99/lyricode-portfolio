@@ -5,6 +5,7 @@ import App from './App.vue'
 import router from './router'
 import './fontAwesomeIcon'
 import i18n from './locales'
+import './firebase'
 
 const app = createApp(App)
 
