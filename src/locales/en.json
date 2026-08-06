@@ -165,11 +165,11 @@
           "h2": "Animated Wallet Top-Up UI",
           "h2Desc": "Includes smooth micro-animations during wallet top-ups to deliver an engaging user experience.",
           "h3": "Room Details & Landlord Contact",
-          "h3Desc": "Allows tenants to check rental details and instantly contact their landlord when assistance is needed."
+          "h3Desc": "Allows tenants to check rental details or contact their landlord when assistance is needed."
         },
         "showcase": {
           "showcase1": "Client Dashboard",
-          "showcase2": "Animated Wallet & Top-Up UI",
+          "showcase2": "Animated Top-Up",
           "showcase3": "Room Details & Landlord Contact"
         }
       }
