@@ -1,4 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import i18n from '@/locales'
 
 const navHeight = 80
 
@@ -18,6 +19,9 @@ const router = createRouter({
           path: '/project-detail/:id',
           name: 'ProjectDetail',
           component: () => import('@/view/content/ProjectDetail.vue'),
+          meta: {
+            title: 'nav.projectDetail',
+          },
         },
       ],
     },
@@ -32,6 +36,15 @@ const router = createRouter({
     }
     return savedPosition || { top: 0 }
   },
+})
+
+router.afterEach((to) => {
+  const titleKey = to.meta.title as string
+  if (titleKey) {
+    document.title = `${i18n.global.t(titleKey)} | LyriCode`
+  } else {
+    document.title = 'LyriCode'
+  }
 })
 
 export default router

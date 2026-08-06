@@ -4,7 +4,8 @@
     "projects": "项目",
     "skills": "技能",
     "contact": "联系",
-    "backToTop": "返回顶部"
+    "backToTop": "返回顶部",
+    "projectDetail": "项目详情"
   },
   "career": {
     "fe": "前端工程师"

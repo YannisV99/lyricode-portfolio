@@ -4,7 +4,8 @@
     "projects": "Projects",
     "skills": "Skills",
     "contact": "Contact",
-    "backToTop": "Back to Top"
+    "backToTop": "Back to Top",
+    "projectDetail": "Project Detail"
   },
   "career": {
     "fe": "Frontend Engineer"
