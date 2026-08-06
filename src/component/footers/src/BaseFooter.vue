@@ -2,12 +2,16 @@
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
+
+const scrollToTop = () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' })
+}
 </script>
 
 <template>
   <div class="base-footer">
     <span class="copy-right-text">@ 2026 LyriCode.</span>
-    <span class="nav-link">{{ t('nav.backToTop') }}</span>
+    <span class="nav-link" @click="scrollToTop">{{ t('nav.backToTop') }}</span>
   </div>
 </template>
 
