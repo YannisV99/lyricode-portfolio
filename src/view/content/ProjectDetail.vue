@@ -247,7 +247,7 @@ watch(
       }
 
       .title-section {
-        max-width: 75%;
+        max-width: 80%;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
