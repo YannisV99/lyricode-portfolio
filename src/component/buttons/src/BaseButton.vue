@@ -43,12 +43,21 @@ defineProps({
 })
 
 const { isDesktop } = useDevice()
+
+const emits = defineEmits<{
+  (e: 'click'): void
+}>()
+
+const handleClickPreview = () => {
+  emits('click')
+}
 </script>
 
 <template>
   <div
     class="base-button"
     :class="[shadowColor, { hover: isHover, 'dark-bg': isDarkBg, 'mobile-view': !isDesktop }]"
+    @click="handleClickPreview"
   >
     <FontAwesomeIcon
       v-if="isFrontIcon"

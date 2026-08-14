@@ -18,6 +18,7 @@ import {
   faUser,
   faKey,
   faChartSimple,
+  faFile,
 } from '@fortawesome/free-solid-svg-icons'
 
 import {
@@ -52,6 +53,7 @@ library.add(
     faUser,
     faKey,
     faChartSimple,
+    faFile,
 
     faHtml5,
     faCss3,

@@ -2,7 +2,8 @@
 import type { ProjectInterface } from '@/interfaces'
 import { useDevice } from '@/services/viewService'
 import { useI18n } from 'vue-i18n'
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
+import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 
 import { AboutCard, AvatarCard, HeroCard, ProjectCard, SkillCard } from '@/component/cards'
 import { BaseTag } from '@/component/tags'
@@ -10,8 +11,24 @@ import { BaseButton } from '@/component/buttons'
 import { PageTitle } from '@/component/labels'
 import { BaseGrid } from '@/component/grids'
 
+const resumeUrl = '/yannis_resume.pdf'
+
 const { isDesktop } = useDevice()
 const { t } = useI18n()
+
+const isPreviewOpen = ref(false)
+const previewMedia = ref<{ type: 'pdf'; src: string } | null>(null)
+
+const handleOpenPreview = (item: { type: 'pdf'; src: string }) => {
+  if (!item.src) return
+  previewMedia.value = item
+  isPreviewOpen.value = true
+}
+
+const handleClosePreview = () => {
+  isPreviewOpen.value = false
+  previewMedia.value = null
+}
 
 const projectList = computed<ProjectInterface[]>(() => [
   {
@@ -44,6 +61,13 @@ const projectList = computed<ProjectInterface[]>(() => [
           <span class="hero-title">{{ t('hero.title') }}</span>
           <span class="hero-description">{{ t('hero.description') }}</span>
         </div>
+        <BaseButton
+          :is-front-icon="true"
+          front-icon="fa-solid fa-file"
+          shadow-color="blue"
+          :title="t('button.viewResume')"
+          @click="handleOpenPreview({ type: 'pdf', src: resumeUrl })"
+        />
       </template>
       <template #right>
         <AvatarCard color="primary" :icon="false" />
@@ -115,9 +139,40 @@ const projectList = computed<ProjectInterface[]>(() => [
       </div>
     </div>
   </div>
+
+  <Teleport to="body">
+    <div
+      v-if="isPreviewOpen && previewMedia"
+      class="preview-modal-backdrop"
+      @click.self="handleClosePreview"
+      :class="{ 'mobile-view': !isDesktop, 'is-pdf': previewMedia.type === 'pdf' }"
+    >
+      <div class="modal-content">
+        <button class="close-btn" @click="handleClosePreview">
+          <FontAwesomeIcon icon="fa-solid fa-xmark" />
+        </button>
+
+        <div class="media-wrapper">
+          <iframe
+            v-if="previewMedia.type === 'pdf'"
+            :src="previewMedia.src"
+            controls
+            autoplay
+            class="full-media"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </Teleport>
 </template>
 
 <style scoped lang="scss">
+@use '@/assets/scss/variables/views' as *;
+
+.preview-modal-backdrop {
+  @include preview-modal-styles;
+}
+
 .home {
   display: flex;
   flex-direction: column;
