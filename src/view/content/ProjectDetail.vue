@@ -228,6 +228,12 @@ watch(
 </template>
 
 <style scoped lang="scss">
+@use '@/assets/scss/variables/views' as *;
+
+.preview-modal-backdrop {
+  @include preview-modal-styles;
+}
+
 .project-detail {
   display: flex;
   flex-direction: column;
@@ -427,110 +433,6 @@ watch(
 
     .description {
       font-size: $font-size;
-    }
-  }
-}
-</style>
-
-<style lang="scss">
-.preview-modal-backdrop {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(8px);
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  box-sizing: border-box;
-
-  .modal-content {
-    position: relative;
-    max-width: 90vw;
-    max-height: 90vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-
-    .close-btn {
-      position: absolute;
-      top: -40px;
-      right: 0;
-      background: transparent;
-      border: none;
-      color: $white;
-      font-size: 24px;
-      cursor: pointer;
-      transition: opacity 0.2s;
-
-      &:hover {
-        opacity: 0.7;
-      }
-    }
-
-    .media-wrapper {
-      max-width: 100%;
-      max-height: 80vh;
-      border-radius: $border-radius;
-      overflow: hidden;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-
-      .full-media {
-        display: block;
-        max-width: 100%;
-        max-height: 80vh;
-        object-fit: contain;
-      }
-    }
-
-    .modal-title {
-      color: $white;
-      font-size: $font-size-lg;
-      font-weight: $font-weight-bold;
-    }
-  }
-
-  &.mobile-view {
-    padding: 10px;
-
-    .modal-content {
-      width: 100%;
-      max-width: 100vw;
-      max-height: 92vh;
-      gap: 8px;
-
-      .close-btn {
-        top: -40px;
-        right: 10px;
-        z-index: 10;
-        background: rgba(0, 0, 0, 0.6);
-        backdrop-filter: blur(4px);
-      }
-
-      .media-wrapper {
-        max-height: 100%;
-        width: 100%;
-
-        .full-media {
-          max-height: 80vh;
-          height: auto;
-          width: 95%;
-          border-radius: $border-radius;
-          object-fit: contain;
-        }
-      }
-
-      .modal-title {
-        font-size: $font-size-xs;
-        padding: 0 10px;
-      }
     }
   }
 }
