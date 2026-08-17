@@ -119,16 +119,16 @@ $project-card-height: 400px;
         }
       }
 
-      &.is-pdf {
-        .media-wrapper .full-media {
-          width: 95vw;
-          height: 75vh;
-        }
-      }
-
       .modal-title {
         font-size: $font-size-xs;
         padding: 0 10px;
+      }
+    }
+
+    &.is-pdf {
+      .media-wrapper .full-media {
+        width: 95vw;
+        height: 70vh;
       }
     }
   }
