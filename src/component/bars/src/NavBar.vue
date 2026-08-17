@@ -122,6 +122,7 @@ const navToHome = () => {
     .brand-container {
       display: flex;
       align-items: center;
+      cursor: pointer;
 
       .brand-image {
         height: $nav-height;
