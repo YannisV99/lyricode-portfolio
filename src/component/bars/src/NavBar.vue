@@ -38,12 +38,16 @@ const handleLang = (code: string) => {
   locale.value = code
   storageLang.value = code
 }
+
+const navToHome = () => {
+  router.push({ name: 'Home' })
+}
 </script>
 
 <template>
   <div class="nav-bar">
     <div class="nav-container" :class="{ 'mobile-view': !isDesktop }">
-      <div class="brand-container">
+      <div class="brand-container" @click="navToHome">
         <img :src="LogoImage" alt="LyriCode Logo" class="brand-image" />
       </div>
 
